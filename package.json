@@ -1,0 +1,10 @@
+{
+  "name": "pitch-kings-card-simulator",
+  "version": "1.0.0",
+  "description": "Pitch Kings — Football trading card pack-opening simulator (localhost-only)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
